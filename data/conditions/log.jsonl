@@ -5590,3 +5590,6 @@
 {"t": "2026-11-26T02:03:07+00:00", "key": "closure:C80OA-0014-2026-11-13-14:01:00", "was": "Full/Miscellaneous Work East PM49.000", "now": null}
 {"t": "2026-11-26T02:03:07+00:00", "key": "closure:C80OB-0003-2026-11-25-08:01:00", "was": "Alternating Lanes/Striping Operation  PM53.356", "now": null}
 {"t": "2026-11-26T02:03:07+00:00", "key": "closure:M80VA-0001-2026-11-25-09:30:00", "was": "Lane/Tree Work  PM23.429", "now": null}
+{"t": "2026-11-30T23:32:57+00:00", "key": "closure:C80OA-0001-2026-11-30-06:01:00", "was": null, "now": "Alternating Lanes/Miscellaneous Work  PM43.167"}
+{"t": "2026-11-30T23:32:57+00:00", "key": "closure:C80OB-0001-2026-11-30-06:01:00", "was": null, "now": "Full/Falsework Removal  PM53.356"}
+{"t": "2026-11-30T23:32:57+00:00", "key": "closure:T80GB-0001-2026-11-30-10:01:00", "was": null, "now": "Full/Emergency Work East PM5.469"}
