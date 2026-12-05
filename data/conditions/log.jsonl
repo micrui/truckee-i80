@@ -5675,3 +5675,22 @@
 {"t": "2026-12-04T17:44:50+00:00", "key": "chain:Rainbow:West", "was": "MAX", "now": "MIN"}
 {"t": "2026-12-04T17:44:50+00:00", "key": "closure:C80OA-0005-2026-12-04-06:01:00", "was": null, "now": "Alternating Lanes/Miscellaneous Work  PM43.167"}
 {"t": "2026-12-04T17:44:50+00:00", "key": "closure:C80OA-0010-2026-12-04-06:01:00", "was": null, "now": "Alternating Lanes/Miscellaneous Work  PM49.000"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:Truckee:East", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:Truckee:West", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:Boca:East", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:DLI (Donner Lake Interchange):West", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:DLI (Donner Lake Interchange):East", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:Yuba Gap:East", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:Eagle Lakes:West", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:Nyack:East", "was": "R-2", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:Nyack:West", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:Kingvale:West", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:Kingvale:East", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:Cisco Grove:East", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:Cisco Grove:West", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:Rainbow:East", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "chain:Rainbow:West", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-05T00:41:13+00:00", "key": "closure:C80OA-0005-2026-12-04-06:01:00", "was": "Alternating Lanes/Miscellaneous Work  PM43.167", "now": null}
+{"t": "2026-12-05T00:41:13+00:00", "key": "closure:C80OB-0001-2026-11-30-06:01:00", "was": "Full/Falsework Removal  PM53.356", "now": null}
+{"t": "2026-12-05T00:41:13+00:00", "key": "closure:T80GB-0004-2026-12-03-11:30:00", "was": "Full/Snow Removal East PM5.469", "now": null}
+{"t": "2026-12-05T00:41:13+00:00", "key": "closure:T80GB-0005-2026-12-03-11:30:00", "was": "Full/Snow Removal West PM5.923", "now": null}
