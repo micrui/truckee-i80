@@ -31,17 +31,5 @@
  "chain:Truckee:East": "R-0",
  "chain:Truckee:West": "R-0",
  "chain:Whitmore:East": "R-0",
- "chain:Yuba Gap:East": "R-0",
- "closure:C80OB-0001-2026-12-04-22:01:00": "Alternating Lanes/Concrete Pour  PM50.736",
- "closure:C80QB-0011-2026-12-04-21:01:00": "Full/Fiber optic installation West PM23.429",
- "closure:C80QB-0012-2026-12-04-21:01:00": "Full/Fiber optic installation West PM23.429",
- "closure:C80QB-0013-2026-12-04-21:01:00": "Lane/Fiber optic installation  PM23.429",
- "closure:C80QB-0014-2026-12-04-21:01:00": "Lane/Fiber optic installation  PM17.117",
- "closure:C80QB-0015-2026-12-04-21:01:00": "Full/Fiber optic installation West PM16.846",
- "closure:C80QB-0016-2026-12-04-21:01:00": "Full/Fiber optic installation West PM10.387",
- "closure:C80QB-0017-2026-12-04-21:01:00": "Full/Fiber optic installation West PM10.350",
- "closure:C80QB-0018-2026-12-04-21:01:00": "Lane/Fiber optic installation  PM9.025",
- "closure:C80QB-0019-2026-12-04-21:01:00": "Lane/Fiber optic installation  PM5.509",
- "closure:C80QB-0020-2026-12-04-22:01:00": "Lane/Fiber optic installation East PM4.160",
- "closure:P80RA-0001-2026-12-04-21:01:00": "Lane/Pavement Repair East PM3.067"
+ "chain:Yuba Gap:East": "R-0"
 }
