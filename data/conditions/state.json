@@ -31,5 +31,16 @@
  "chain:Truckee:East": "R-0",
  "chain:Truckee:West": "R-0",
  "chain:Whitmore:East": "R-0",
- "chain:Yuba Gap:East": "R-0"
+ "chain:Yuba Gap:East": "R-0",
+ "closure:C80BA-0001-2026-12-07-07:01:00": "Lane/Emergency Work  PM27.115",
+ "closure:C80BB-0001-2026-12-07-07:01:00": "Lane/Drainage Work  PM66.333",
+ "closure:C80NA-0002-2026-12-07-06:30:00": "Lane/Pavement Work  PM61.648",
+ "closure:C80OA-0001-2026-12-07-06:01:00": "Alternating Lanes/Miscellaneous Work  PM43.167",
+ "closure:C80OA-0006-2026-12-07-06:01:00": "Alternating Lanes/Miscellaneous Work  PM49.000",
+ "closure:C80OA-0011-2026-12-07-06:01:00": "Full/Miscellaneous Work East PM46.310",
+ "closure:C80OA-0015-2026-12-07-06:01:00": "Full/Miscellaneous Work East PM46.310",
+ "closure:C80OA-0019-2026-12-07-06:01:00": "Full/Miscellaneous Work East PM46.935",
+ "closure:C80OA-0023-2026-12-07-06:01:00": "Full/Miscellaneous Work East PM46.935",
+ "closure:C80OA-0027-2026-12-07-06:01:00": "Full/Miscellaneous Work East PM49.000",
+ "closure:C80OA-0031-2026-12-07-06:01:00": "Full/Miscellaneous Work East PM49.000"
 }
