@@ -5730,3 +5730,14 @@
 {"t": "2026-12-07T15:58:27+00:00", "key": "closure:C80OA-0023-2026-12-07-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM46.935"}
 {"t": "2026-12-07T15:58:27+00:00", "key": "closure:C80OA-0027-2026-12-07-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM49.000"}
 {"t": "2026-12-07T15:58:27+00:00", "key": "closure:C80OA-0031-2026-12-07-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM49.000"}
+{"t": "2026-12-08T04:55:33+00:00", "key": "closure:C80BA-0001-2026-12-07-07:01:00", "was": "Lane/Emergency Work  PM27.115", "now": null}
+{"t": "2026-12-08T04:55:33+00:00", "key": "closure:C80BB-0001-2026-12-07-07:01:00", "was": "Lane/Drainage Work  PM66.333", "now": null}
+{"t": "2026-12-08T04:55:33+00:00", "key": "closure:C80NA-0002-2026-12-07-06:30:00", "was": "Lane/Pavement Work  PM61.648", "now": null}
+{"t": "2026-12-08T04:55:33+00:00", "key": "closure:C80OA-0001-2026-12-07-06:01:00", "was": "Alternating Lanes/Miscellaneous Work  PM43.167", "now": null}
+{"t": "2026-12-08T04:55:33+00:00", "key": "closure:C80OA-0006-2026-12-07-06:01:00", "was": "Alternating Lanes/Miscellaneous Work  PM49.000", "now": null}
+{"t": "2026-12-08T04:55:33+00:00", "key": "closure:C80OA-0011-2026-12-07-06:01:00", "was": "Full/Miscellaneous Work East PM46.310", "now": null}
+{"t": "2026-12-08T04:55:33+00:00", "key": "closure:C80OA-0015-2026-12-07-06:01:00", "was": "Full/Miscellaneous Work East PM46.310", "now": null}
+{"t": "2026-12-08T04:55:33+00:00", "key": "closure:C80OA-0019-2026-12-07-06:01:00", "was": "Full/Miscellaneous Work East PM46.935", "now": null}
+{"t": "2026-12-08T04:55:33+00:00", "key": "closure:C80OA-0023-2026-12-07-06:01:00", "was": "Full/Miscellaneous Work East PM46.935", "now": null}
+{"t": "2026-12-08T04:55:33+00:00", "key": "closure:C80OA-0027-2026-12-07-06:01:00", "was": "Full/Miscellaneous Work East PM49.000", "now": null}
+{"t": "2026-12-08T04:55:33+00:00", "key": "closure:C80OA-0031-2026-12-07-06:01:00", "was": "Full/Miscellaneous Work East PM49.000", "now": null}
