@@ -5759,3 +5759,19 @@
 {"t": "2026-12-08T16:17:55+00:00", "key": "closure:C80XA-0013-2026-12-08-06:01:00", "was": null, "now": "Full/Drainage Work East PM41.873"}
 {"t": "2026-12-08T16:17:55+00:00", "key": "closure:C80XA-0014-2026-12-08-07:30:00", "was": null, "now": "Full/Drainage Work East PM41.372"}
 {"t": "2026-12-08T16:17:55+00:00", "key": "closure:P80UA-0002-2026-12-08-08:01:00", "was": null, "now": "Lane/Tree Work  PM22.212"}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80BA-0002-2026-12-08-07:01:00", "was": "Lane/Emergency Work  PM27.115", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80BB-0002-2026-12-08-07:01:00", "was": "Lane/Drainage Work  PM66.333", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80NA-0003-2026-12-08-06:30:00", "was": "Lane/Pavement Work  PM61.648", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80OA-0002-2026-12-08-06:01:00", "was": "Alternating Lanes/Miscellaneous Work  PM43.167", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80OA-0007-2026-12-08-06:01:00", "was": "Alternating Lanes/Miscellaneous Work  PM49.000", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80OA-0012-2026-12-08-06:01:00", "was": "Full/Miscellaneous Work East PM46.310", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80OA-0016-2026-12-08-06:01:00", "was": "Full/Miscellaneous Work East PM46.310", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80OA-0020-2026-12-08-06:01:00", "was": "Full/Miscellaneous Work East PM46.935", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80OA-0024-2026-12-08-06:01:00", "was": "Full/Miscellaneous Work East PM46.935", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80OA-0028-2026-12-08-06:01:00", "was": "Full/Miscellaneous Work East PM49.000", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80OA-0032-2026-12-08-06:01:00", "was": "Full/Miscellaneous Work East PM49.000", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80XA-0005-2026-12-08-06:01:00", "was": "Lane/Guardrail Repair  PM40.300", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80XA-0006-2026-12-08-06:01:00", "was": "Full/Guardrail Repair West PM38.347", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80XA-0012-2026-12-08-06:01:00", "was": "Alternating Lanes/Drainage Work  PM41.350", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80XA-0013-2026-12-08-06:01:00", "was": "Full/Drainage Work East PM41.873", "now": null}
+{"t": "2026-12-09T02:00:05+00:00", "key": "closure:C80XA-0014-2026-12-08-07:30:00", "was": "Full/Drainage Work East PM41.372", "now": null}
