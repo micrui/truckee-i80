@@ -5811,3 +5811,27 @@
 {"t": "2026-12-10T05:31:10+00:00", "key": "closure:C80OA-0033-2026-12-09-06:01:00", "was": "Full/Miscellaneous Work East PM49.000", "now": null}
 {"t": "2026-12-10T05:31:10+00:00", "key": "closure:C80XA-0007-2026-12-09-06:01:00", "was": "Full/Guardrail Repair West PM38.347", "now": null}
 {"t": "2026-12-10T05:31:10+00:00", "key": "closure:C80XA-0008-2026-12-09-06:01:00", "was": "Lane/Guardrail Repair  PM40.300", "now": null}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80BA-0004-2026-12-10-07:01:00", "was": null, "now": "Lane/Emergency Work  PM27.115"}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80OA-0004-2026-12-10-06:01:00", "was": null, "now": "Alternating Lanes/Miscellaneous Work  PM43.167"}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80OA-0009-2026-12-10-06:01:00", "was": null, "now": "Alternating Lanes/Miscellaneous Work  PM49.000"}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80OA-0014-2026-12-10-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM46.310"}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80OA-0018-2026-12-10-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM46.310"}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80OA-0022-2026-12-10-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM46.935"}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80OA-0026-2026-12-10-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM46.935"}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80OA-0030-2026-12-10-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM49.000"}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80OA-0034-2026-12-10-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM49.000"}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:M80OB-0004-2026-12-10-11:01:00", "was": null, "now": "Moving/Striping Operation  PM14.186"}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:P80UA-0004-2026-12-10-08:01:00", "was": null, "now": "Lane/Tree Work  PM22.212"}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:P80UA-0006-2026-12-10-07:01:00", "was": null, "now": "Lane/Shoulder Work  PM65.841"}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80QB-0027-2026-12-09-21:01:00", "was": "Full/Fiber optic installation West PM33.131", "now": null}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80QB-0031-2026-12-09-21:01:00", "was": "Lane/Fiber optic installation  PM34.992", "now": null}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80QB-0035-2026-12-09-21:01:00", "was": "Full/Fiber optic installation West PM34.992", "now": null}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80QB-0059-2026-12-09-21:01:00", "was": "Lane/Fiber optic installation  PM5.509", "now": null}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80QB-0067-2026-12-09-21:01:00", "was": "Lane/Fiber optic installation  PM9.025", "now": null}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80QB-0071-2026-12-09-21:01:00", "was": "Full/Fiber optic installation West PM10.350", "now": null}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80QB-0075-2026-12-09-21:01:00", "was": "Full/Fiber optic installation West PM10.387", "now": null}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80QB-0079-2026-12-09-21:01:00", "was": "Lane/Fiber optic installation  PM17.117", "now": null}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80QB-0083-2026-12-09-21:01:00", "was": "Full/Fiber optic installation West PM16.846", "now": null}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80QB-0087-2026-12-09-21:01:00", "was": "Lane/Fiber optic installation  PM23.429", "now": null}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80QB-0091-2026-12-09-21:01:00", "was": "Full/Fiber optic installation West PM23.429", "now": null}
+{"t": "2026-12-10T22:02:08+00:00", "key": "closure:C80QB-0095-2026-12-09-21:01:00", "was": "Full/Fiber optic installation West PM23.429", "now": null}
