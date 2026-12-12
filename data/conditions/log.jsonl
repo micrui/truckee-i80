@@ -5876,3 +5876,14 @@
 {"t": "2026-12-12T05:16:30+00:00", "key": "closure:C80QB-0076-2026-12-10-21:01:00", "was": "Full/Fiber optic installation West PM10.387", "now": null}
 {"t": "2026-12-12T05:16:30+00:00", "key": "closure:C80QB-0080-2026-12-10-21:01:00", "was": "Lane/Fiber optic installation  PM17.117", "now": null}
 {"t": "2026-12-12T05:16:30+00:00", "key": "closure:C80QB-0084-2026-12-10-21:01:00", "was": "Full/Fiber optic installation West PM16.846", "now": null}
+{"t": "2026-12-12T20:57:17+00:00", "key": "closure:T80JB-0001-2026-12-12-02:01:00", "was": null, "now": "Lane/Emergency Work  PM56.755"}
+{"t": "2026-12-12T20:57:17+00:00", "key": "closure:T80JB-0002-2026-12-12-04:01:00", "was": null, "now": "Full/Accident Investigation  PM54.812"}
+{"t": "2026-12-12T20:57:17+00:00", "key": "closure:C80QB-0002-2026-12-11-21:01:00", "was": "Full/Fiber optic installation West PM33.131", "now": null}
+{"t": "2026-12-12T20:57:17+00:00", "key": "closure:C80QB-0003-2026-12-11-21:01:00", "was": "Lane/Fiber optic installation  PM34.992", "now": null}
+{"t": "2026-12-12T20:57:17+00:00", "key": "closure:C80QB-0004-2026-12-11-21:01:00", "was": "Full/Fiber optic installation West PM34.992", "now": null}
+{"t": "2026-12-12T20:57:17+00:00", "key": "closure:C80QB-0010-2026-12-11-21:01:00", "was": "Lane/Fiber optic installation  PM5.509", "now": null}
+{"t": "2026-12-12T20:57:17+00:00", "key": "closure:C80QB-0012-2026-12-11-21:01:00", "was": "Lane/Fiber optic installation  PM9.025", "now": null}
+{"t": "2026-12-12T20:57:17+00:00", "key": "closure:C80QB-0013-2026-12-11-21:01:00", "was": "Full/Fiber optic installation West PM10.350", "now": null}
+{"t": "2026-12-12T20:57:17+00:00", "key": "closure:C80QB-0014-2026-12-11-21:01:00", "was": "Full/Fiber optic installation West PM10.387", "now": null}
+{"t": "2026-12-12T20:57:17+00:00", "key": "closure:C80QB-0015-2026-12-11-21:01:00", "was": "Lane/Fiber optic installation  PM17.117", "now": null}
+{"t": "2026-12-12T20:57:17+00:00", "key": "closure:C80QB-0016-2026-12-11-21:01:00", "was": "Full/Fiber optic installation West PM16.846", "now": null}
