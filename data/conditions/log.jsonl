@@ -5893,3 +5893,17 @@
 {"t": "2026-12-13T09:01:20+00:00", "key": "closure:T80JB-0002-2026-12-12-04:01:00", "was": "Full/Accident Investigation  PM54.812", "now": null}
 {"t": "2026-12-14T01:14:39+00:00", "key": "closure:T80EB-0001-2026-12-12-15:30:00", "was": "Full/Emergency Work West PM14.301", "now": null}
 {"t": "2026-12-14T01:14:39+00:00", "key": "closure:T80EB-0002-2026-12-12-17:01:00", "was": "Lane/Emergency Work  PM15.518", "now": null}
+{"t": "2026-12-14T16:06:38+00:00", "key": "closure:C80BA-0001-2026-12-14-07:30:00", "was": null, "now": "Lane/Emergency Work  PM27.115"}
+{"t": "2026-12-14T16:06:38+00:00", "key": "closure:C80OA-0001-2026-12-14-06:01:00", "was": null, "now": "Alternating Lanes/Miscellaneous Work  PM43.167"}
+{"t": "2026-12-14T16:06:38+00:00", "key": "closure:C80OA-0006-2026-12-14-06:01:00", "was": null, "now": "Alternating Lanes/Miscellaneous Work  PM49.000"}
+{"t": "2026-12-14T16:06:38+00:00", "key": "closure:C80OA-0011-2026-12-14-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM44.752"}
+{"t": "2026-12-14T16:06:38+00:00", "key": "closure:C80OA-0015-2026-12-14-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM46.310"}
+{"t": "2026-12-14T16:06:38+00:00", "key": "closure:C80OA-0019-2026-12-14-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM46.310"}
+{"t": "2026-12-14T16:06:38+00:00", "key": "closure:C80OA-0023-2026-12-14-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM46.935"}
+{"t": "2026-12-14T16:06:38+00:00", "key": "closure:C80OA-0027-2026-12-14-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM46.935"}
+{"t": "2026-12-14T16:06:38+00:00", "key": "closure:C80OA-0032-2026-12-14-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM49.000"}
+{"t": "2026-12-14T16:06:38+00:00", "key": "closure:C80OA-0037-2026-12-14-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM49.000"}
+{"t": "2026-12-14T16:06:38+00:00", "key": "closure:C80OB-0002-2026-12-14-07:01:00", "was": null, "now": "Lane/Electrical Work West PM27.392"}
+{"t": "2026-12-14T16:06:38+00:00", "key": "closure:C80OB-0004-2026-12-14-07:01:00", "was": null, "now": "Lane/Electrical Work East PM27.392"}
+{"t": "2026-12-14T16:06:38+00:00", "key": "closure:C80XA-0001-2026-12-14-06:01:00", "was": null, "now": "Lane/Grinding Operation  PM35.100"}
+{"t": "2026-12-14T16:06:38+00:00", "key": "closure:M80TB-0001-2026-12-14-06:01:00", "was": null, "now": "Lane/Guardrail Repair  PM17.500"}
