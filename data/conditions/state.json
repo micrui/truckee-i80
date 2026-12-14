@@ -31,7 +31,5 @@
  "chain:Truckee:East": "R-0",
  "chain:Truckee:West": "R-0",
  "chain:Whitmore:East": "R-0",
- "chain:Yuba Gap:East": "R-0",
- "closure:T80EB-0001-2026-12-12-15:30:00": "Full/Emergency Work West PM14.301",
- "closure:T80EB-0002-2026-12-12-17:01:00": "Lane/Emergency Work  PM15.518"
+ "chain:Yuba Gap:East": "R-0"
 }

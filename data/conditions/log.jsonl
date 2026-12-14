@@ -5891,3 +5891,5 @@
 {"t": "2026-12-13T09:01:20+00:00", "key": "closure:T80EB-0002-2026-12-12-17:01:00", "was": null, "now": "Lane/Emergency Work  PM15.518"}
 {"t": "2026-12-13T09:01:20+00:00", "key": "closure:T80JB-0001-2026-12-12-02:01:00", "was": "Lane/Emergency Work  PM56.755", "now": null}
 {"t": "2026-12-13T09:01:20+00:00", "key": "closure:T80JB-0002-2026-12-12-04:01:00", "was": "Full/Accident Investigation  PM54.812", "now": null}
+{"t": "2026-12-14T01:14:39+00:00", "key": "closure:T80EB-0001-2026-12-12-15:30:00", "was": "Full/Emergency Work West PM14.301", "now": null}
+{"t": "2026-12-14T01:14:39+00:00", "key": "closure:T80EB-0002-2026-12-12-17:01:00", "was": "Lane/Emergency Work  PM15.518", "now": null}
