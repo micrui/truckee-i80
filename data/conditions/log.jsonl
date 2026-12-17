@@ -6023,3 +6023,13 @@
 {"t": "2026-12-17T04:53:39+00:00", "key": "closure:P80UA-0006-2026-12-16-08:01:00", "was": "Lane/Tree Work  PM63.954", "now": null}
 {"t": "2026-12-17T04:53:39+00:00", "key": "closure:P80UA-0009-2026-12-16-07:30:00", "was": "Lane/Sign Work  PM55.764", "now": null}
 {"t": "2026-12-17T04:53:39+00:00", "key": "closure:P80UA-0011-2026-12-16-08:01:00", "was": "Lane/Tree Work  PM22.212", "now": null}
+{"t": "2026-12-17T11:28:17+00:00", "key": "closure:C80QB-0030-2026-12-16-21:01:00", "was": null, "now": "Lane/Fiber optic installation  PM34.992"}
+{"t": "2026-12-17T11:28:17+00:00", "key": "closure:C80QB-0033-2026-12-16-21:01:00", "was": null, "now": "Full/Fiber optic installation West PM33.131"}
+{"t": "2026-12-17T11:28:17+00:00", "key": "closure:C80QB-0038-2026-12-16-21:01:00", "was": null, "now": "Full/Fiber optic installation  PM33.131"}
+{"t": "2026-12-17T11:28:17+00:00", "key": "closure:C80QB-0068-2026-12-16-21:01:00", "was": null, "now": "Lane/Fiber optic installation  PM5.509"}
+{"t": "2026-12-17T11:28:17+00:00", "key": "closure:C80QB-0072-2026-12-16-21:01:00", "was": null, "now": "Lane/Fiber optic installation East PM4.160"}
+{"t": "2026-12-17T11:28:17+00:00", "key": "closure:C80QB-0076-2026-12-16-21:01:00", "was": null, "now": "Lane/Fiber optic installation  PM9.025"}
+{"t": "2026-12-17T11:28:17+00:00", "key": "closure:C80QB-0080-2026-12-16-21:01:00", "was": null, "now": "Full/Fiber optic installation West PM10.350"}
+{"t": "2026-12-17T11:28:17+00:00", "key": "closure:C80QB-0084-2026-12-16-21:01:00", "was": null, "now": "Full/Fiber optic installation West PM10.387"}
+{"t": "2026-12-17T11:28:17+00:00", "key": "closure:C80QB-0088-2026-12-16-21:01:00", "was": null, "now": "Lane/Fiber optic installation  PM17.117"}
+{"t": "2026-12-17T11:28:17+00:00", "key": "closure:C80QB-0092-2026-12-16-21:01:00", "was": null, "now": "Full/Fiber optic installation West PM16.846"}
