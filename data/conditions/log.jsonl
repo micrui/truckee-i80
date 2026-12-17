@@ -6070,3 +6070,6 @@
 {"t": "2026-12-17T17:18:14+00:00", "key": "closure:C80QB-0092-2026-12-16-21:01:00", "was": "Full/Fiber optic installation West PM16.846", "now": null}
 {"t": "2026-12-17T17:18:14+00:00", "key": "closure:P80RA-0009-2026-12-16-19:01:00", "was": "Lane/Utility Work East PM7.421", "now": null}
 {"t": "2026-12-17T17:18:14+00:00", "key": "closure:P80RA-0013-2026-12-16-19:01:00", "was": "Lane/Utility Work South PM7.421", "now": null}
+{"t": "2026-12-17T21:26:01+00:00", "key": "closure:M80VA-0002-2026-12-17-09:30:00", "was": null, "now": "Lane/Bridge Work  PM38.347"}
+{"t": "2026-12-17T21:26:01+00:00", "key": "closure:M80VA-0004-2026-12-17-09:30:00", "was": null, "now": "Full/Bridge Work  PM37.782"}
+{"t": "2026-12-17T21:26:01+00:00", "key": "closure:M80VA-0006-2026-12-17-09:30:00", "was": null, "now": "Full/Bridge Work West PM37.782"}
