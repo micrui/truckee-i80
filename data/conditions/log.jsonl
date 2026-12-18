@@ -6073,3 +6073,6 @@
 {"t": "2026-12-17T21:26:01+00:00", "key": "closure:M80VA-0002-2026-12-17-09:30:00", "was": null, "now": "Lane/Bridge Work  PM38.347"}
 {"t": "2026-12-17T21:26:01+00:00", "key": "closure:M80VA-0004-2026-12-17-09:30:00", "was": null, "now": "Full/Bridge Work  PM37.782"}
 {"t": "2026-12-17T21:26:01+00:00", "key": "closure:M80VA-0006-2026-12-17-09:30:00", "was": null, "now": "Full/Bridge Work West PM37.782"}
+{"t": "2026-12-18T00:54:31+00:00", "key": "closure:C80XA-0005-2026-12-17-07:01:00", "was": "Alternating Lanes/Grinding Operation  PM35.100", "now": null}
+{"t": "2026-12-18T00:54:31+00:00", "key": "closure:M80EB-0002-2026-12-17-09:01:00", "was": "Lane/Tree Work  PM15.518", "now": null}
+{"t": "2026-12-18T00:54:31+00:00", "key": "closure:M80EB-0003-2026-12-17-09:01:00", "was": "Lane/Tree Work  PM14.301", "now": null}
