@@ -6134,3 +6134,18 @@
 {"t": "2026-12-19T01:30:00+00:00", "key": "closure:P80UA-0004-2026-12-18-08:01:00", "was": "Lane/Tree Work  PM63.148", "now": null}
 {"t": "2026-12-19T01:30:00+00:00", "key": "closure:P80UA-0008-2026-12-18-08:01:00", "was": "Lane/Tree Work  PM63.954", "now": null}
 {"t": "2026-12-19T01:30:00+00:00", "key": "closure:T80XA-0001-2026-12-18-09:01:00", "was": "Full/Emergency Work East PM53.356", "now": null}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80OA-0001-2026-12-18-19:01:00", "was": null, "now": "Alternating Lanes/Grinding Operation  PM43.167"}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80QB-0003-2026-12-18-21:01:00", "was": null, "now": "Lane/Fiber optic installation  PM34.992"}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80QB-0004-2026-12-18-21:01:00", "was": null, "now": "Full/Fiber optic installation West PM33.131"}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80QB-0005-2026-12-18-21:01:00", "was": null, "now": "Full/Fiber optic installation  PM33.131"}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80QB-0010-2026-12-18-21:01:00", "was": null, "now": "Lane/Fiber optic installation  PM5.509"}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80QB-0011-2026-12-18-21:01:00", "was": null, "now": "Lane/Fiber optic installation East PM4.160"}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80QB-0012-2026-12-18-21:01:00", "was": null, "now": "Lane/Fiber optic installation  PM9.025"}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80QB-0013-2026-12-18-21:01:00", "was": null, "now": "Full/Fiber optic installation West PM10.350"}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80QB-0014-2026-12-18-21:01:00", "was": null, "now": "Full/Fiber optic installation West PM10.387"}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80QB-0015-2026-12-18-21:01:00", "was": null, "now": "Lane/Fiber optic installation  PM17.117"}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80QB-0016-2026-12-18-21:01:00", "was": null, "now": "Full/Fiber optic installation West PM16.846"}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:P80RA-0001-2026-12-18-19:01:00", "was": null, "now": "Lane/Utility Work East PM7.421"}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:P80RA-0002-2026-12-18-19:01:00", "was": null, "now": "Lane/Utility Work South PM7.421"}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80OA-0010-2026-12-18-06:01:00", "was": "Alternating Lanes/Grinding and Paving  PM49.000", "now": null}
+{"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80OA-0046-2026-12-18-13:01:00", "was": "Alternating Lanes/Grinding Operation  PM43.167", "now": null}
