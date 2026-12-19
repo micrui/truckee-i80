@@ -6149,3 +6149,4 @@
 {"t": "2026-12-19T06:53:15+00:00", "key": "closure:P80RA-0002-2026-12-18-19:01:00", "was": null, "now": "Lane/Utility Work South PM7.421"}
 {"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80OA-0010-2026-12-18-06:01:00", "was": "Alternating Lanes/Grinding and Paving  PM49.000", "now": null}
 {"t": "2026-12-19T06:53:15+00:00", "key": "closure:C80OA-0046-2026-12-18-13:01:00", "was": "Alternating Lanes/Grinding Operation  PM43.167", "now": null}
+{"t": "2026-12-19T12:57:56+00:00", "key": "closure:M80EB-0001-2026-12-19-03:01:00", "was": null, "now": "Moving/Sweeping Operation  PM0.000"}
