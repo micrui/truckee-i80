@@ -32,7 +32,5 @@
  "chain:Truckee:West": "R-0",
  "chain:Whitmore:East": "R-0",
  "chain:Yuba Gap:East": "R-0",
- "closure:C80OA-0001-2026-12-18-19:01:00": "Alternating Lanes/Grinding Operation  PM43.167",
- "closure:C80OA-0002-2026-12-19-11:01:00": "Alternating Lanes/Grinding Operation  PM43.167",
- "closure:M80EB-0001-2026-12-19-03:01:00": "Moving/Sweeping Operation  PM0.000"
+ "closure:C80OA-0002-2026-12-19-11:01:00": "Alternating Lanes/Grinding Operation  PM43.167"
 }
