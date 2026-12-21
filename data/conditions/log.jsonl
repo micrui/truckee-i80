@@ -6168,3 +6168,10 @@
 {"t": "2026-12-20T03:54:14+00:00", "key": "closure:C80OA-0003-2026-12-19-19:01:00", "was": null, "now": "Alternating Lanes/Grinding Operation  PM43.167"}
 {"t": "2026-12-20T03:54:14+00:00", "key": "closure:C80OA-0002-2026-12-19-11:01:00", "was": "Alternating Lanes/Grinding Operation  PM43.167", "now": null}
 {"t": "2026-12-20T19:49:18+00:00", "key": "closure:C80OA-0003-2026-12-19-19:01:00", "was": "Alternating Lanes/Grinding Operation  PM43.167", "now": null}
+{"t": "2026-12-21T02:28:13+00:00", "key": "chain:Truckee:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T02:28:13+00:00", "key": "chain:Truckee:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T02:28:13+00:00", "key": "chain:DLI (Donner Lake Interchange):West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T02:28:13+00:00", "key": "chain:DLI (Donner Lake Interchange):East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T02:28:13+00:00", "key": "chain:Kingvale:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T02:28:13+00:00", "key": "chain:Kingvale:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T02:28:13+00:00", "key": "chain:Rainbow:West", "was": "R-0", "now": "MAX"}
