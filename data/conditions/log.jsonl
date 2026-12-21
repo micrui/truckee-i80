@@ -6175,3 +6175,21 @@
 {"t": "2026-12-21T02:28:13+00:00", "key": "chain:Kingvale:West", "was": "R-0", "now": "MAX"}
 {"t": "2026-12-21T02:28:13+00:00", "key": "chain:Kingvale:East", "was": "R-0", "now": "MAX"}
 {"t": "2026-12-21T02:28:13+00:00", "key": "chain:Rainbow:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Overland Trail - OTL Truck Screens:West", "was": "R-0", "now": "R-2"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Boca:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Boca:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Floriston On-ramp:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Floriston On-ramp:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Yuba Gap:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Eagle Lakes:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Drum:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Whitmore:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Nyack:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Nyack:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Drum (Whitmore):West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Cisco Grove:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Cisco Grove:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "chain:Rainbow:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "closure:T80GB-0001-2026-12-20-18:30:00", "was": null, "now": "Full/Snow Removal East PM5.469"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "closure:T80GB-0002-2026-12-20-18:30:00", "was": null, "now": "Full/Snow Removal West PM5.923"}
+{"t": "2026-12-21T09:31:01+00:00", "key": "closure:T80GB-0003-2026-12-20-18:30:00", "was": null, "now": "Full/Snow Removal West PM5.923"}
