@@ -6193,3 +6193,15 @@
 {"t": "2026-12-21T09:31:01+00:00", "key": "closure:T80GB-0001-2026-12-20-18:30:00", "was": null, "now": "Full/Snow Removal East PM5.469"}
 {"t": "2026-12-21T09:31:01+00:00", "key": "closure:T80GB-0002-2026-12-20-18:30:00", "was": null, "now": "Full/Snow Removal West PM5.923"}
 {"t": "2026-12-21T09:31:01+00:00", "key": "closure:T80GB-0003-2026-12-20-18:30:00", "was": null, "now": "Full/Snow Removal West PM5.923"}
+{"t": "2026-12-21T19:40:49+00:00", "key": "chain:Alta:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T19:40:49+00:00", "key": "chain:Baxter:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-21T19:40:49+00:00", "key": "closure:C80OA-0004-2026-12-21-06:01:00", "was": null, "now": "Alternating Lanes/Grinding Operation  PM43.167"}
+{"t": "2026-12-21T19:40:49+00:00", "key": "closure:C80OA-0007-2026-12-21-06:01:00", "was": null, "now": "Alternating Lanes/Grinding Operation  PM49.000"}
+{"t": "2026-12-21T19:40:49+00:00", "key": "closure:C80OA-0010-2026-12-21-06:01:00", "was": null, "now": "Full/Grinding Operation East PM44.752"}
+{"t": "2026-12-21T19:40:49+00:00", "key": "closure:C80OA-0013-2026-12-21-06:01:00", "was": null, "now": "Full/Grinding Operation East PM46.310"}
+{"t": "2026-12-21T19:40:49+00:00", "key": "closure:C80OA-0016-2026-12-21-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM46.310"}
+{"t": "2026-12-21T19:40:49+00:00", "key": "closure:C80OA-0019-2026-12-21-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM46.935"}
+{"t": "2026-12-21T19:40:49+00:00", "key": "closure:C80OA-0022-2026-12-21-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM46.935"}
+{"t": "2026-12-21T19:40:49+00:00", "key": "closure:C80OA-0025-2026-12-21-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM49.000"}
+{"t": "2026-12-21T19:40:49+00:00", "key": "closure:C80OA-0028-2026-12-21-06:01:00", "was": null, "now": "Full/Miscellaneous Work East PM49.000"}
+{"t": "2026-12-21T19:40:49+00:00", "key": "closure:C80OB-0010-2026-12-21-07:01:00", "was": null, "now": "Lane/Electrical Work  PM29.323"}
