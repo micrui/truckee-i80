@@ -2,17 +2,20 @@
 
 ## Caltrans PeMS (pems.dot.ca.gov)
 
-- Access is through a registered PeMS account held by the site maintainer, created
-  2026-08-09 with the Terms of Use reviewed at signup. An archived copy of the policy
-  as presented (dated December 7, 2000) is in `sources/pems-use-policy-2000-12-07.txt`.
-- The policy states that site content "unless otherwise indicated, is considered in the
-  public domain" and prohibits attempts "to defeat or circumvent security features, or
-  to utilize this system for other than its intended purposes."
-- Use here: one scheduled pull per day (the prior day's District 3 five-minute file,
-  one listing request and one download), plus occasional manual pulls for historical
-  baselines, all through the account's normal endpoints with an identifying user-agent.
-  No circumvention of access controls. Credentials live in GitHub Actions secrets and
-  the maintainer's keychain; they are never stored in this repository.
+- Caltrans rebuilt PeMS in November 2026. The site is now a public download service
+  ("Traffic Data Downloads"): no account, no login, clearinghouse files under
+  /feeds/clhouse/ with the same filenames as before. The daily pull fetches the prior
+  day's District 3 five-minute file directly, one request per day, with an identifying
+  user-agent. The old login-gated clearinghouse, and the login itself, no longer exist;
+  the registered account and its credentials are retired.
+- History, kept for provenance: access from 2026-08-09 to 2026-11-16 was through a
+  registered PeMS account held by the site maintainer, with the Terms of Use reviewed
+  at signup. An archived copy of the policy as presented (dated December 7, 2000) is in
+  `sources/pems-use-policy-2000-12-07.txt`. That policy stated site content "unless
+  otherwise indicated, is considered in the public domain" and prohibited attempts "to
+  defeat or circumvent security features". Credentials were kept in GitHub Actions
+  secrets and the maintainer's keychain, never in this repository; the Actions secrets
+  are now unused and can be deleted.
 
 ## Caltrans open feeds (no authentication)
 
@@ -22,12 +25,15 @@
 - Current conditions text: roads.dot.ca.gov/roadinfo/i80
 - Annual AADT and truck AADT: Caltrans GIS REST layers (gisdata.dot.ca.gov)
 
-## CHP incidents
+## CHP incidents (series ended 2026-11-16)
 
-- Live traffic incidents (collisions, hazards, fires) via the PeMS CHP Incidents Day
-  dataset, statewide, filtered to the I-80 corridor box from Baxter to the Nevada state line (lat 39.2–39.6, lon −120.9 to −119.99), matching the corridor’s chain-control territory. Pulled by the same daily
-  job into `data/chp/`. This is the real-time incident feed; TIMS below is the
-  adjudicated historical crash record.
+- Live traffic incidents (collisions, hazards, fires) came from the PeMS CHP Incidents
+  Day dataset, statewide, filtered to the I-80 corridor box from Baxter to the Nevada
+  state line (lat 39.2–39.6, lon −120.9 to −119.99), matching the corridor's
+  chain-control territory, pulled daily into `data/chp/`. The rebuilt PeMS does not
+  carry this dataset, so the series ends with the old clearinghouse on 2026-11-16. The
+  collected files stay as the record; a replacement live-incident source is being
+  sought. TIMS below remains the adjudicated historical crash record.
 
 ## Crash data
 

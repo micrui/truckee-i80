@@ -13,10 +13,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # The rebuilt PeMS (Nov 2026) is a public download site; no credentials.
       - name: Pull and aggregate yesterday
-        env:
-          PEMS_USER: ${{ secrets.PEMS_USER }}
-          PEMS_PASS: ${{ secrets.PEMS_PASS }}
         run: |
           python3 pems_daily.py
           python3 render_site.py

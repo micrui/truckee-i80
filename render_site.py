@@ -215,7 +215,10 @@ def render():
   <h2>Incidents by month, 2026</h2>
   {bar_chart(month_pairs, color="#e05252")}
   <p class="src">CHP dispatch incidents on I-80 between Baxter and the state line. Categories and
-  the year-to-date table are on the <a href="safety.html">safety page</a>.</p>
+  the year-to-date table are on the <a href="safety.html">safety page</a>.
+  This series ends 2026-11-16: Caltrans rebuilt PeMS in November 2026 and the new public
+  download site does not carry the CHP incident feed. The counts above stay as the
+  collected record; a replacement source is being sought.</p>
 
   <h2>Most recent incidents</h2>
   <div class="table-scroll"><table>
