@@ -6265,3 +6265,20 @@
 {"t": "2026-12-22T16:30:13+00:00", "key": "closure:C80QB-0062-2026-12-21-21:01:00", "was": "Full/Fiber optic installation East PM3.661", "now": null}
 {"t": "2026-12-22T16:30:13+00:00", "key": "closure:P80RA-0009-2026-12-21-19:01:00", "was": "Lane/Utility Work East PM7.421", "now": null}
 {"t": "2026-12-22T16:30:13+00:00", "key": "closure:P80RA-0012-2026-12-21-19:01:00", "was": "Lane/Utility Work South PM7.421", "now": null}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:Truckee:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:DLI (Donner Lake Interchange):West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:DLI (Donner Lake Interchange):East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:Yuba Gap:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:Eagle Lakes:West", "was": "MIN", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:Drum:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:Whitmore:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:Nyack:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:Nyack:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:Kingvale:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:Kingvale:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:Drum (Whitmore):West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:Cisco Grove:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:Cisco Grove:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:Rainbow:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "chain:Rainbow:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-22T21:49:12+00:00", "key": "closure:T80GB-0001-2026-12-20-18:30:00", "was": "Full/Snow Removal East PM5.469", "now": null}
