@@ -6282,3 +6282,7 @@
 {"t": "2026-12-22T21:49:12+00:00", "key": "chain:Rainbow:East", "was": "MAX", "now": "R-0"}
 {"t": "2026-12-22T21:49:12+00:00", "key": "chain:Rainbow:West", "was": "MAX", "now": "R-0"}
 {"t": "2026-12-22T21:49:12+00:00", "key": "closure:T80GB-0001-2026-12-20-18:30:00", "was": "Full/Snow Removal East PM5.469", "now": null}
+{"t": "2026-12-23T01:58:08+00:00", "key": "closure:C80OB-0011-2026-12-22-07:01:00", "was": "Lane/Electrical Work  PM29.323", "now": null}
+{"t": "2026-12-23T01:58:08+00:00", "key": "closure:C80OB-0014-2026-12-22-07:01:00", "was": "Lane/Electrical Work West PM27.392", "now": null}
+{"t": "2026-12-23T01:58:08+00:00", "key": "closure:P80UA-0001-2026-12-22-08:01:00", "was": "Lane/Tree Work  PM3.865", "now": null}
+{"t": "2026-12-23T01:58:08+00:00", "key": "closure:T80GB-0002-2026-12-20-18:30:00", "was": "Full/Snow Removal West PM5.923", "now": null}
