@@ -6312,3 +6312,6 @@
 {"t": "2026-12-23T16:19:59+00:00", "key": "closure:M80TB-0001-2026-12-22-08:01:00", "was": "Lane/Clean Ditches  PM21.315", "now": null}
 {"t": "2026-12-23T21:26:52+00:00", "key": "closure:M80EB-0002-2026-12-23-09:01:00", "was": null, "now": "Lane/Drainage Work  PM0.692"}
 {"t": "2026-12-23T21:26:52+00:00", "key": "closure:T80XA-0001-2026-12-23-05:59:00", "was": "Full/Emergency Work East PM53.356", "now": null}
+{"t": "2026-12-24T01:44:33+00:00", "key": "closure:C80OB-0015-2026-12-23-07:01:00", "was": "Lane/Electrical Work West PM27.392", "now": null}
+{"t": "2026-12-24T01:44:33+00:00", "key": "closure:M80EB-0002-2026-12-23-09:01:00", "was": "Lane/Drainage Work  PM0.692", "now": null}
+{"t": "2026-12-24T01:44:33+00:00", "key": "closure:P80UA-0002-2026-12-23-08:01:00", "was": "Lane/Tree Work  PM3.865", "now": null}
