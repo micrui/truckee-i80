@@ -6373,3 +6373,31 @@
 {"t": "2026-12-25T16:16:48+00:00", "key": "chain:Rainbow:West", "was": "R-0", "now": "MAX"}
 {"t": "2026-12-25T16:16:48+00:00", "key": "closure:T80GB-0006-2026-12-25-02:15:00", "was": null, "now": "Full/Snow Removal East PM5.469"}
 {"t": "2026-12-25T16:16:48+00:00", "key": "closure:T80GB-0007-2026-12-25-02:15:00", "was": null, "now": "Full/Snow Removal West PM5.923"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Truckee:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Truckee:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Boca:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Boca:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Floriston On-ramp:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Floriston On-ramp:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Castle Peak, (@ DRA Holding only):East", "was": "R-2", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:DLI (Donner Lake Interchange):West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:DLI (Donner Lake Interchange):East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Yuba Gap:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Eagle Lakes:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Colfax:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Gold Run:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Alta:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Alta:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Baxter:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Baxter:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Drum:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Whitmore:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Nyack:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Nyack:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Kingvale:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Kingvale:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Drum (Whitmore):West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Cisco Grove:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Cisco Grove:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Rainbow:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-25T21:26:36+00:00", "key": "chain:Rainbow:West", "was": "MAX", "now": "R-0"}
