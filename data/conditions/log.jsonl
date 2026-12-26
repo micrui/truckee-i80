@@ -6401,3 +6401,25 @@
 {"t": "2026-12-25T21:26:36+00:00", "key": "chain:Cisco Grove:West", "was": "MAX", "now": "R-0"}
 {"t": "2026-12-25T21:26:36+00:00", "key": "chain:Rainbow:East", "was": "MAX", "now": "R-0"}
 {"t": "2026-12-25T21:26:36+00:00", "key": "chain:Rainbow:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Truckee:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Truckee:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Boca:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Boca:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Floriston On-ramp:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Floriston On-ramp:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Castle Peak, (@ DRA Holding only):East", "was": "R-0", "now": "R-2"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:DLI (Donner Lake Interchange):West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:DLI (Donner Lake Interchange):East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Yuba Gap:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Eagle Lakes:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Drum:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Whitmore:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Nyack:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Nyack:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Kingvale:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Kingvale:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Drum (Whitmore):West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Cisco Grove:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Cisco Grove:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Rainbow:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-26T15:04:27+00:00", "key": "chain:Rainbow:West", "was": "R-0", "now": "MAX"}
