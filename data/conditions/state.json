@@ -6,7 +6,7 @@
  "chain:Baxter:East": "R-0",
  "chain:Baxter:West": "R-0",
  "chain:Boca:East": "MAX",
- "chain:Boca:West": "MAX",
+ "chain:Boca:West": "R-0",
  "chain:Castle Peak, (@ DRA Holding only):East": "R-2",
  "chain:Cisco Grove:East": "MAX",
  "chain:Cisco Grove:West": "MAX",
