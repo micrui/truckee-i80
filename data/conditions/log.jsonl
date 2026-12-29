@@ -6474,3 +6474,12 @@
 {"t": "2026-12-29T10:29:58+00:00", "key": "chain:Rainbow:East", "was": "R-0", "now": "MAX"}
 {"t": "2026-12-29T10:29:58+00:00", "key": "chain:Rainbow:West", "was": "R-0", "now": "MAX"}
 {"t": "2026-12-29T10:29:58+00:00", "key": "closure:M80VA-0001-2026-12-28-11:30:00", "was": "Lane/Drainage Cleaning  PM33.131", "now": null}
+{"t": "2026-12-29T18:15:30+00:00", "key": "chain:Castle Peak, (@ DRA Holding only):East", "was": "R-2", "now": "R-0"}
+{"t": "2026-12-29T18:15:30+00:00", "key": "chain:Yuba Gap:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-29T18:15:30+00:00", "key": "chain:Alta:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-29T18:15:30+00:00", "key": "chain:Baxter:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-29T18:15:30+00:00", "key": "chain:Drum:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-29T18:15:30+00:00", "key": "chain:Whitmore:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-29T18:15:30+00:00", "key": "chain:Nyack:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-29T18:15:30+00:00", "key": "chain:Drum (Whitmore):West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-29T18:15:30+00:00", "key": "closure:P80UA-0002-2026-12-29-08:01:00", "was": null, "now": "Lane/Tree Work  PM69.010"}
