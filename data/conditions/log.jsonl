@@ -6497,3 +6497,10 @@
 {"t": "2026-12-30T05:15:38+00:00", "key": "closure:P80UA-0002-2026-12-29-08:01:00", "was": "Lane/Tree Work  PM69.010", "now": null}
 {"t": "2026-12-30T13:02:29+00:00", "key": "chain:Alta:West", "was": "R-0", "now": "MAX"}
 {"t": "2026-12-30T13:02:29+00:00", "key": "chain:Baxter:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-30T20:22:38+00:00", "key": "chain:Boca:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-30T20:22:38+00:00", "key": "chain:Floriston On-ramp:East", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-30T20:22:38+00:00", "key": "chain:Floriston On-ramp:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-30T20:22:38+00:00", "key": "chain:Alta:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-30T20:22:38+00:00", "key": "chain:Baxter:East", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-30T20:22:38+00:00", "key": "chain:Baxter:West", "was": "MAX", "now": "R-0"}
+{"t": "2026-12-30T20:22:38+00:00", "key": "closure:P80UA-0003-2026-12-30-08:01:00", "was": null, "now": "Lane/Tree Work  PM69.010"}
