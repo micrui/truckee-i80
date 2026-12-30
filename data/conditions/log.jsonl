@@ -6495,3 +6495,5 @@
 {"t": "2026-12-30T05:15:38+00:00", "key": "chain:Floriston On-ramp:East", "was": "R-0", "now": "MAX"}
 {"t": "2026-12-30T05:15:38+00:00", "key": "chain:Floriston On-ramp:West", "was": "R-0", "now": "MAX"}
 {"t": "2026-12-30T05:15:38+00:00", "key": "closure:P80UA-0002-2026-12-29-08:01:00", "was": "Lane/Tree Work  PM69.010", "now": null}
+{"t": "2026-12-30T13:02:29+00:00", "key": "chain:Alta:West", "was": "R-0", "now": "MAX"}
+{"t": "2026-12-30T13:02:29+00:00", "key": "chain:Baxter:West", "was": "R-0", "now": "MAX"}
