@@ -6513,3 +6513,7 @@
 {"t": "2026-12-31T16:38:45+00:00", "key": "chain:Alta:East", "was": "R-0", "now": "MAX"}
 {"t": "2026-12-31T16:38:45+00:00", "key": "chain:Baxter:East", "was": "R-0", "now": "MAX"}
 {"t": "2026-12-31T16:38:45+00:00", "key": "chain:Baxter:West", "was": "R-0", "now": "MAX"}
+{"t": "2027-01-01T11:40:10+00:00", "key": "chain:Alta:West", "was": "MAX", "now": "R-0"}
+{"t": "2027-01-01T11:40:10+00:00", "key": "chain:Alta:East", "was": "MAX", "now": "R-0"}
+{"t": "2027-01-01T11:40:10+00:00", "key": "chain:Baxter:East", "was": "MAX", "now": "R-0"}
+{"t": "2027-01-01T11:40:10+00:00", "key": "chain:Baxter:West", "was": "MAX", "now": "R-0"}
