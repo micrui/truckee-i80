@@ -8,3 +8,8 @@
 # while the chp.ca.gov homepage served normally. Not a cloud artifact; see the
 # addendum in data/health/2026-10.md. Kept here until the citation is settled.
 https://www.chp.ca.gov/programs-services/services-information/switrs-internet-statewide-integrated-traffic-records-system
+# 2027-01-01: truckeehistory.org turned on site-wide bot protection since the
+# December sweep; the challenge does not auto-clear from a cloud session. The
+# site is fine (a sibling page served full content in the same probe run over
+# in truckee-trains). Confirm locally and clear.
+https://www.truckeehistory.org/rainbow-bridge.html
