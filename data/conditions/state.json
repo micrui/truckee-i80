@@ -15,7 +15,7 @@
  "chain:DLI (Donner Lake Interchange):East": "MAX",
  "chain:DLI (Donner Lake Interchange):West": "MAX",
  "chain:Drum (Whitmore):West": "R-0",
- "chain:Drum:East": "R-0",
+ "chain:Drum:East": "MAX",
  "chain:Eagle Lakes:West": "MAX",
  "chain:Floriston On-ramp:East": "MAX",
  "chain:Floriston On-ramp:West": "MAX",
@@ -30,8 +30,9 @@
  "chain:Rainbow:West": "MAX",
  "chain:Truckee:East": "MAX",
  "chain:Truckee:West": "MAX",
- "chain:Whitmore:East": "R-0",
+ "chain:Whitmore:East": "MAX",
  "chain:Yuba Gap:East": "MAX",
  "closure:T80GB-0006-2026-12-25-02:15:00": "Full/Snow Removal East PM5.469",
- "closure:T80GB-0007-2026-12-25-02:15:00": "Full/Snow Removal West PM5.923"
+ "closure:T80GB-0007-2026-12-25-02:15:00": "Full/Snow Removal West PM5.923",
+ "closure:T80JB-0001-2027-01-02-05:45:00": "Full/Accident Investigation  PM54.130"
 }

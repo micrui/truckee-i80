@@ -6520,3 +6520,6 @@
 {"t": "2027-01-02T01:05:42+00:00", "key": "chain:Drum:East", "was": "MAX", "now": "R-0"}
 {"t": "2027-01-02T01:05:42+00:00", "key": "chain:Whitmore:East", "was": "MAX", "now": "R-0"}
 {"t": "2027-01-02T01:05:42+00:00", "key": "chain:Drum (Whitmore):West", "was": "MAX", "now": "R-0"}
+{"t": "2027-01-02T15:38:38+00:00", "key": "chain:Drum:East", "was": "R-0", "now": "MAX"}
+{"t": "2027-01-02T15:38:38+00:00", "key": "chain:Whitmore:East", "was": "R-0", "now": "MAX"}
+{"t": "2027-01-02T15:38:38+00:00", "key": "closure:T80JB-0001-2027-01-02-05:45:00", "was": null, "now": "Full/Accident Investigation  PM54.130"}
