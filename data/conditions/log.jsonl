@@ -6517,3 +6517,6 @@
 {"t": "2027-01-01T11:40:10+00:00", "key": "chain:Alta:East", "was": "MAX", "now": "R-0"}
 {"t": "2027-01-01T11:40:10+00:00", "key": "chain:Baxter:East", "was": "MAX", "now": "R-0"}
 {"t": "2027-01-01T11:40:10+00:00", "key": "chain:Baxter:West", "was": "MAX", "now": "R-0"}
+{"t": "2027-01-02T01:05:42+00:00", "key": "chain:Drum:East", "was": "MAX", "now": "R-0"}
+{"t": "2027-01-02T01:05:42+00:00", "key": "chain:Whitmore:East", "was": "MAX", "now": "R-0"}
+{"t": "2027-01-02T01:05:42+00:00", "key": "chain:Drum (Whitmore):West", "was": "MAX", "now": "R-0"}
